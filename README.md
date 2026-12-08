@@ -8,7 +8,7 @@
 
 以下のリンクから配布パッケージをダウンロードし、任意のフォルダに解凍（展開）してください。
 
-- **[AICodingProfiler.zip](https://github.com/shred0901-DEV/CodeChecker/raw/refs/heads/main/AICodingProfiler.zip)**
+- **[AICodingProfiler.zip](https://github.com/shred0901-DEV/AICodingProfiler_Beta/raw/refs/heads/main/AICodingProfiler.zip)**
 
 ---
 
