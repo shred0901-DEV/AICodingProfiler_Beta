@@ -31,6 +31,12 @@ class ClaudeApiProvider(BaseHttpApiProvider):
     @property
     def default_models(self) -> list[str]:
         return [
+            "claude-opus-5-5",
+            "claude-sonnet-5-5",
+            "claude-haiku-5-5",
+            "claude-fable-5-2",
+            "claude-sonnet-4",
+            "claude-opus-4",
             "claude-3-5-haiku-20241022",
             "claude-3-5-sonnet-20241022",
             "claude-3-7-sonnet-20250219",
