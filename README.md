@@ -7,6 +7,7 @@
 ## ダウンロード
 
 以下のリンクから配布パッケージをダウンロードし、任意のフォルダに解凍（展開）してください。
+※Embedded版はまだ準備してません。依存パッケージ未インストール環境の場合は後述の依存パッケージインストールが必要になります。
 
 - **[AICodingProfiler.zip](https://github.com/shred0901-DEV/AICodingProfiler_Beta/raw/refs/heads/main/AICodingProfiler.zip)**
 
