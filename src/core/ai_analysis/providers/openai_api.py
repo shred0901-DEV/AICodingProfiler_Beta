@@ -58,8 +58,6 @@ class OpenAIApiProvider(BaseHttpApiProvider):
             ],
             "response_format": {"type": "json_object"},
         }
-        if not model_id.startswith(("o1", "o3")):
-            payload["temperature"] = 0.2
         return self.ENDPOINT_URL, headers, payload
 
     def _parse_http_response(

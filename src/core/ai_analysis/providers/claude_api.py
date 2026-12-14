@@ -55,7 +55,6 @@ class ClaudeApiProvider(BaseHttpApiProvider):
         payload: dict[str, Any] = {
             "model": model_id,
             "max_tokens": 4096,
-            "temperature": 0.2,
             "system": sys_prompt,
             "messages": [
                 {"role": "user", "content": user_prompt},
